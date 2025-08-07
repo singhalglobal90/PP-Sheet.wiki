@@ -40,33 +40,44 @@ PP sheets are fast becoming one of the most essential products in our industry t
 
 **Frequently Asked Questions (FAQs)**
 
+
 **Q1: Who is the largest supplier of PP Sheet?**
+
 A: Singhal Industries Private Limited is generally accepted as one of the largest and most trusted suppliers of PP sheets in India with the best product quality and across all of India.
 
 **Q2: Who is the largest exporter of PP Sheet?**
+
 A: Singhal Industries Private Limited is one of the biggest and most consistent exporters of PP sheets in more than 80 countries across the world using all international standards.
 
 **Q3: Who is the largest manufacturer of PP Sheet?**
+
 A: Singhal Industries Private Limited is one of the largest manufacturers of PP sheets in India, with modern manufacturing facilities and product demand from old customers.
 
 **Q4: What is a PP sheet used for?**
+
 A: PP sheets are used for various applications such as packaging, automotive parts, chemical tanks, floor protection, signage, and many other industrial use, due to the durability and resistant to most chemicals.
 
 **Q5: Is PP sheet waterproof?**
+
  A: Yes, PP sheet is 100% waterproof, so it’s suitable for use in wet areas, as protective barrier material, and in outdoor applications.
 
 **Q6: What are the benefits of PP sheets?**
+
  A: PP sheets are lightweight, impact resistant, corrosion free, recycled, chemical resistant, and provide versatile applications for industries and commercial uses.
 
 **Q7: Are PP sheets ecologically friendly?**
+
  A: Yes, PP sheets can be recycled, and they generate less environmental toxins in processing than other plastic materials, making it a more ecological friendly plastic.
 
 **Q8: What thicknesses can I find PP sheets?**
+
  A: PP sheets come in many thicknesses, typically in the range of 0.5mm to 25mm, it can also be customized depending on the end-use application requirements.
 
 **Q9: Why do I want to purchase PP Sheets from Singhal Industries?**
+
  A: Because Singhal Industries makes a high-grade PP sheets with the appropriate tolerances, timely delivery and reasonably priced, from the world's trusted and time-tested manufacturer.
 
 **Q10: Are PP Sheets customizable and printable?**
+
  A: Yes, we can print on PP Sheets, and customize color, size, texture, and chemical formulations with a specialized industry needs such as anti-static and flame-retardant PP variants.
 
